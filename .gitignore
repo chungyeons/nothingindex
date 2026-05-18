@@ -36,6 +36,14 @@ yarn-error.log*
 # vercel
 .vercel
 
+# firebase
+.firebase/
+firebase-debug.log
+
+# SQLite WAL (이 두 파일만 제외, .db는 commit)
+.data/*.db-wal
+.data/*.db-shm
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
